@@ -1,9 +1,9 @@
-# My Life · Field Journal — V0.2
-
-Free offline-first PWA prototype for water logging, editable reminders, habits, Rove weekly targets, project stages and weekly reflection. Data is stored locally in the browser. Use Week → Export data backup to save a JSON copy.
-
-## Install
-Host this folder on an HTTPS site or localhost, open it in Android Chrome, then use the browser menu → Install app / Add to Home screen. Opening index.html directly from a ZIP is not enough for full PWA installation.
-
-## Important notification limitation
-This prototype tracks reminders but does not yet deliver dependable background alarms. Android may suspend a PWA when the browser is closed or battery-optimized. Do not rely on this as the sole medication alarm; a native Android local-notification layer and real-device testing are needed for that.
+My Life · Field Journal — V6
+Update
+Completed projects no longer appear in the Home screen's Active projects area.
+Completed projects remain available in the Projects tab.
+Add new projects, rename existing projects, add/edit/remove stages.
+Existing projects and progress remain stored under the existing my-life-v02 local-storage key.
+Service worker cache updated to my-life-v05 so browsers fetch the new files.
+Deploy
+Upload and replace index.html, app.js, styles.css, sw.js, and manifest.webmanifest in the same GitHub Pages repository. Do not clear browser site data or change the app's local-storage key.
